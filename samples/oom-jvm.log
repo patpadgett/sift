@@ -1,0 +1,152 @@
+2026-12-08T02:10:00Z api-prod-01 order-api[48213]: INFO starting order-api 2.14.0 (JVM 17.0.9, container memory 2GiB)
+2026-12-08T02:10:01Z api-prod-01 order-api[48213]: INFO loading configuration from /etc/order-api/application.yaml
+2026-12-08T02:10:02Z api-prod-01 order-api[48213]: INFO JVM initial heap 256MiB, max heap 1536MiB, metaspace 128MiB
+2026-12-08T02:10:03Z api-prod-01 order-api[48213]: INFO Started OrderApiApplication in 6.812 seconds
+2026-12-08T02:10:04Z api-prod-01 order-api[48213]: INFO Tomcat started on port 8080 (http)
+2026-12-08T02:10:05Z api-prod-01 order-api[48213]: INFO initializing HikariCP connection pool, maximumPoolSize=20
+2026-12-08T02:10:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:10:06Z api-prod-01 order-api[48213]: INFO health check endpoint ready at /health
+2026-12-08T02:10:07Z edge-01 nginx[812]: INFO GET /health upstream=api-prod-01:8080 status=200 time=4ms
+2026-12-08T02:10:08Z db-prod-01 postgres[812]: LOG database system is ready to accept connections
+2026-12-08T02:10:09Z cache-01 redis[900]: INFO PING ok, used_memory=118MB
+2026-12-08T02:10:10Z monitor-01 node-exporter[443]: INFO node scrape ok, load=0.42
+2026-12-08T02:10:11Z backup-01 backup[2200]: INFO nightly snapshot scheduler armed
+2026-12-08T02:10:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:10:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:10:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:11:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:11:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:11:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:11:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:11:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:11:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:11:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:11:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:11:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:12:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:12:00Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:12:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:12:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:12:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:12:18Z monitor-01 node-exporter[443]: INFO node scrape ok, load=0.44
+2026-12-08T02:12:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:12:20Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:12:23Z backup-01 backup[2200]: INFO backup status ok, last successful snapshot=02:00:00Z
+2026-12-08T02:12:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:12:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:12:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:12:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:12:40Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:13:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:13:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:13:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:13:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:13:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:13:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:13:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:13:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:13:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:14:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:14:00Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:14:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:14:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:14:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:14:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:14:20Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:14:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:14:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:14:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:14:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:14:40Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:15:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:15:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:15:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:15:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:15:18Z monitor-01 node-exporter[443]: INFO node scrape ok, load=0.44
+2026-12-08T02:15:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:15:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:15:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:15:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:15:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:16:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:16:00Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:16:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:16:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:16:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:16:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:16:20Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:16:23Z backup-01 backup[2200]: INFO backup status ok, last successful snapshot=02:00:00Z
+2026-12-08T02:16:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:16:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:16:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:16:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:16:40Z api-prod-01 order-api[48213]: INFO connection pool validated: 20/20, idle=7
+2026-12-08T02:17:00Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:17:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:17:10Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 124 buffers (0.3%); 0 transactions logged
+2026-12-08T02:17:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:17:20Z api-prod-01 order-api[48213]: INFO GET /api/orders HTTP/1.1 200 1832 12ms
+2026-12-08T02:17:25Z cache-01 redis[900]: INFO GET order:{7341}:cache hit, latency=0.21ms
+2026-12-08T02:17:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:17:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:17:40Z api-prod-01 order-api[48213]: INFO GET /api/inventory HTTP/1.1 200 1832 12ms
+2026-12-08T02:18:00Z api-prod-01 order-api[48213]: WARN heap memory usage: 71% (1.42G/2.00G)
+2026-12-08T02:18:00Z api-prod-01 order-api[48213]: INFO GC pause (Young) 38ms, 412 objects collected
+2026-12-08T02:18:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:18:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:18:18Z monitor-01 node-exporter[443]: INFO node scrape ok, load=0.44
+2026-12-08T02:18:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:18:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:19:00Z api-prod-01 order-api[48213]: WARN heap memory usage: 78% (1.56G/2.00G)
+2026-12-08T02:19:00Z api-prod-01 order-api[48213]: INFO GC pause (Young) 44ms, 398 objects collected
+2026-12-08T02:19:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:19:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:19:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:19:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:20:00Z api-prod-01 order-api[48213]: WARN heap memory usage: 84% (1.68G/2.00G)
+2026-12-08T02:20:00Z api-prod-01 order-api[48213]: INFO GC pause (Mixed) 112ms, 22 objects collected
+2026-12-08T02:20:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:20:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:20:23Z backup-01 backup[2200]: INFO backup status ok, last successful snapshot=02:00:00Z
+2026-12-08T02:20:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:20:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:21:00Z api-prod-01 order-api[48213]: WARN heap memory usage: 89% (1.78G/2.00G)
+2026-12-08T02:21:00Z api-prod-01 order-api[48213]: INFO GC pause (Mixed) 146ms, 18 objects collected
+2026-12-08T02:21:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:21:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:21:18Z monitor-01 node-exporter[443]: INFO node scrape ok, load=0.44
+2026-12-08T02:21:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:21:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:22:00Z api-prod-01 order-api[48213]: WARN heap memory usage: 94% (1.88G/2.00G)
+2026-12-08T02:22:00Z api-prod-01 order-api[48213]: INFO GC overhead limit exceeded
+2026-12-08T02:22:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:22:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:22:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:22:30Z api-prod-01 order-api[48213]: ERROR java.lang.OutOfMemoryError: Java heap space
+2026-12-08T02:22:30Z api-prod-01 order-api[48213]: ERROR 	at com.example.order.api.OrderRepository.fetch(OrderRepository.java:214)
+2026-12-08T02:22:30Z api-prod-01 order-api[48213]: ERROR 	at com.example.order.api.OrderService.load(OrderService.java:148)
+2026-12-08T02:22:30Z api-prod-01 order-api[48213]: ERROR 	at com.example.order.api.OrderController.handle(OrderController.java:92)
+2026-12-08T02:22:31Z api-prod-01 order-api[48213]: ERROR Reached heap boundary; waiting for GC
+2026-12-08T02:22:32Z api-prod-01 order-api[48213]: ERROR Metaspace is within bounds; heap is the constraint
+2026-12-08T02:22:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:23:04Z api-prod-01 kernel: ERROR java invoked oom-killer: gfp_mask=0x00000000002c2c40 order=0 oom_score_adj=0
+2026-12-08T02:23:04Z api-prod-01 kernel: ERROR Out of memory: Kill process 48213 (java) score 1000 or sacrifice a child
+2026-12-08T02:23:04Z api-prod-01 kernel: ERROR Killed process 48213 (java) total-vm:8123456kB, anon-rss:1984512kB, file-rss:10240kB, shmem-rss:0kB
+2026-12-08T02:23:04Z api-prod-01 kernel: ERROR oom_memcg=/sys/fs/cgroup/order-api/memory
+2026-12-08T02:23:05Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 118 buffers (0.25%); 0 transactions logged
+2026-12-08T02:23:10Z edge-01 nginx[812]: ERROR 10.0.2.31 - - [08/Dec/2026:02:23:10 +0000] "GET /api/orders HTTP/1.1" 502 121 "-" "agent/2.0" upstream prematurely closed connection while reading response header from upstream
+2026-12-08T02:23:11Z edge-01 nginx[812]: ERROR 10.0.2.32 - - [08/Dec/2026:02:23:11 +0000] "GET /api/inventory HTTP/1.1" 502 121 "-" "curl/8.5.0" connect() failed (111: Connection refused) while connecting to upstream
+2026-12-08T02:23:12Z monitor-01 blackbox[444]: ERROR probe https://api.example.com/health returned 502 for 3 consecutive checks
+2026-12-08T02:23:12Z cache-01 redis[900]: INFO PING ok, used_memory=120MB
+2026-12-08T02:23:15Z monitor-01 node-exporter[443]: WARNING probe api-prod-01:8080/health failed: connection refused
+2026-12-08T02:23:20Z backup-01 backup[2200]: INFO snapshot skipped: node api-prod-01 not ready
+2026-12-08T02:23:28Z edge-01 nginx[812]: INFO GET /health upstream=payments-prod-01:8443 status=200 time=3ms
+2026-12-08T02:23:30Z db-prod-01 postgres[812]: LOG checkpoint complete: wrote 98 buffers (0.2%)
+2026-12-08T02:23:35Z payments-prod-01 nginx[777]: INFO GET /v1/payments/health HTTP/1.1 200 128 5ms
+2026-12-08T02:23:40Z cache-01 redis[900]: INFO PING ok, used_memory=121MB
+2026-12-08T02:24:00Z edge-01 nginx[812]: ERROR 10.0.2.33 - - [08/Dec/2026:02:24:00 +0000] "GET /api/orders HTTP/1.1" 502 121 "-" "browser/1.0" connect() failed (111: Connection refused) while connecting to upstream
+2026-12-08T02:24:05Z monitor-01 blackbox[444]: ERROR probe https://api.example.com/health still returning 502
+2026-12-08T02:24:10Z api-prod-01 systemd: WARN order-api.service entered failed state: main process exited, code=killed, status=9/KILL
+2026-12-08T02:24:15Z api-prod-01 systemd: INFO order-api.service restart scheduled in 30s
+2026-12-08T02:24:20Z db-prod-01 postgres[812]: LOG autovacuum launcher started
+2026-12-08T02:24:30Z edge-01 nginx[812]: ERROR 10.0.2.34 - - [08/Dec/2026:02:24:30 +0000] "GET /api/inventory HTTP/1.1" 502 121 "-" "mobile/3.1" upstream prematurely closed connection while reading response header from upstream
